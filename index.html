@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghibli Vibe Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="stereo.mp3" autoplay loop></audio>
+
+<div class="main-box">
+
+    <!-- PAGE 1: UPLOAD -->
+    <div id="page1" class="page">
+        <div class="box">
+            <h1>✨ Ghibli Vibe Scanner ✨</h1>
+            <p>Upload your photo to discover your Ghibli Vibe</p>
+            <h2>Guidelines + Security</h2>
+            <ul>
+                <li>📸 Upload your magical photo</li>
+                <li>🌿 Discover your Ghibli spirit vibe</li>
+                <li>🛡️ 100% Private - Photo auto-deleted after scan</li>
+                <li>No Account needed</li>
+            </ul>
+            <label class="upload-btn">
+                📷 Photo Upload
+                <input type="file" accept="image/*" onchange="uploadPhoto(event)">
+            </label>
+        </div>
+    </div>
+
+    <!-- PAGE 2: WALLPAPER DOWNLOAD -->
+    <div id="page2" class="page">
+        <div class="box">
+            <h2>A Vibe Matching Wallpaper For The Pretty Soul</h2>
+            <div class="wallpaper-container">
+                <img id="wallpaperImg" src="">
+            </div>
+            <a id="downloadWallpaper" href="#" download>📥 Download Wallpaper</a>
+            <button onclick="goToPage3()">Next →</button>
+        </div>
+    </div>
+
+    <!-- PAGE 3: RESULT -->
+    <div id="page3" class="page">
+        <div class="box">
+            <img id="ghibliChar" src="">
+            <h3>AFFIRMATION</h3>
+            <p id="aff1"></p>
+            <p id="aff2"></p>
+            <p id="aff3"></p>
+
+            <h3>QUOTE</h3>
+            <p id="quote"></p>
+            <p id="author"></p>
+
+            <h3>SONGS</h3>
+            <a id="song1" href="#" target="_blank"></a><br>
+            <a id="song2" href="#" target="_blank"></a><br>
+            <a id="song3" href="#" target="_blank"></a><br>
+
+            <button onclick="goToPage4()">Next →</button>
+        </div>
+    </div>
+
+    <!-- PAGE 4: THANK YOU -->
+    <div id="page4" class="page">
+        <div class="box">
+            <h2>🦋Thank you sweet soul 💖</h2>
+            <p>💎Always be shining ✨</p>
+            <p>🥀Your vibe is your magic. Keep shining🧚‍♀️</p>
+            <p>🥰Made with Love for you💖</p>
+            <button onclick="goToPage1()">Scan Again</button>
+        </div>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
